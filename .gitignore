@@ -1,0 +1,28 @@
+# Compiled output
+out/
+bin/
+*.class
+
+# Runtime log
+usb_log.txt
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+nbproject/
+.github/appmod-java/
+.dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Note: the library jars in lib/ are intentionally NOT ignored,
+# so the project can be compiled straight after download.
